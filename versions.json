@@ -1,6 +1,6 @@
 {
-  "version": "1.0.8",
-  "changelog": "Exports for Contacts and Inventory",
-  "installer_url": "https://github.com/Lucentico/opel-releases/releases/download/v1.0.8/opel_1.0.8_x64-setup.exe",
-  "sha256": "9ef54834c8342a0ff00158524bc16445e59768de698ecd3ae45ab4476ef54152"
+  "version": "1.0.9",
+  "changelog": "DailyKit & Bug Fixes in awpl items sent to dropdown",
+  "installer_url": "https://github.com/Lucentico/opel-releases/releases/download/v1.0.9/opel_1.0.9_x64-setup.exe",
+  "sha256": "167bb18fb5104023891bdb7a54d95a38645a0f033e3c5b6aee5ba882e5ad3e31"
 }
