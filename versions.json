@@ -1,6 +1,6 @@
 {
-  "version": "1.0.9",
-  "changelog": "DailyKit & Bug Fixes in awpl items sent to dropdown",
-  "installer_url": "https://github.com/Lucentico/opel-releases/releases/download/v1.0.9/opel_1.0.9_x64-setup.exe",
-  "sha256": "167bb18fb5104023891bdb7a54d95a38645a0f033e3c5b6aee5ba882e5ad3e31"
+  "version": "1.0.10",
+  "changelog": "Updated Bridge as per new AWPL update, Auto sync every 5 mins. maximized window, first send to awpl sync fail fixed.",
+  "installer_url": "https://github.com/Lucentico/opel-releases/releases/download/v1.0.10/opel_1.0.10_x64-setup.exe",
+  "sha256": "1fde2a7458e931340e6eb3c4b6a7264eaeaeea79fa7ec6e41b60c19a28b1c0c8"
 }
