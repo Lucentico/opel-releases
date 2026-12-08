@@ -1,6 +1,6 @@
 {
-  "version": "1.0.14",
-  "changelog": "Spotlight Cols per View | Thermal print Sale group",
-  "installer_url": "https://github.com/Lucentico/opel-releases/releases/download/v1.0.14/opel_1.0.14_x64-setup.exe",
-  "sha256": "99630babadb133f4644afec12a05bde38209a20e515256b77b5becc6fe6a2864"
+  "version": "1.0.15",
+  "changelog": "Spotlight add to cart shelf qty>0 | alt+f4 fix | Contacts Metro| Bug Fixes",
+  "installer_url": "https://github.com/Lucentico/opel-releases/releases/download/v1.0.15/opel_1.0.15_x64-setup.exe",
+  "sha256": "541983c224e4b18a1bff61eba6fb37091b3e3490bcdf414cace177d8fe814b98"
 }
