@@ -1,6 +1,6 @@
 {
-  "version": "1.0.15",
-  "changelog": "Spotlight add to cart shelf qty>0 | alt+f4 fix | Contacts Metro| Bug Fixes",
-  "installer_url": "https://github.com/Lucentico/opel-releases/releases/download/v1.0.15/opel_1.0.15_x64-setup.exe",
-  "sha256": "541983c224e4b18a1bff61eba6fb37091b3e3490bcdf414cace177d8fe814b98"
+  "version": "1.0.16",
+  "changelog": "Spotlight bug fixes | opel color coded",
+  "installer_url": "https://github.com/Lucentico/opel-releases/releases/download/v1.0.16/opel_1.0.16_x64-setup.exe",
+  "sha256": "cca6425165a00b91fc6f417fe203847056d3b6b13e09c34f5ed34c72ed52d8be"
 }
